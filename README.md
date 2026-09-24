@@ -66,7 +66,3 @@ I am a beginner for programing language with VFX artist background , creating mo
 <a href="https://handlebarsjs.com/">
   <img src="https://img.shields.io/badge/Handlebars.js-000000?style=for-the-badge&logo=Handlebars.js&logoColor=white">
 </a>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muchuanhung&show_icons=true&locale=en&layout=compact" alt="muchuanhung" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muchuanhung&show_icons=true&locale=en" alt="muchuanhung" /></p>
