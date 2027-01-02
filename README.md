@@ -8,12 +8,30 @@
 
 Short GIFs merged into open-source READMEs, made with my tool [make-demo-video](https://github.com/muchuanhung/make-demo-video).
 
-| Project | What it is | What I made | Merged |
-|---|---|---|---|
-| [jCodeMunch](https://github.com/jgravelle/jcodemunch-mcp) | Code retrieval for AI agents | Feature tour, revised after the maintainer's frame-by-frame review | [#1787](https://github.com/jgravelle/jcodemunch-mcp/pull/1787) |
-| [gitlab-mcp](https://github.com/zereight/gitlab-mcp) | MCP server for GitLab | Recording of a real Claude Code session, edited down | [#1224](https://github.com/zereight/gitlab-mcp/pull/1224) |
-| [GoNavi](https://github.com/Syngnat/GoNavi) | Multi-source database client | Feature tour in English and Chinese | [#1712](https://github.com/Syngnat/GoNavi/pull/1712) |
-| [TokenEater](https://github.com/AThevon/TokenEater) | macOS app for AI usage limits | Feature tour, added to the README by the maintainer | [#370](https://github.com/AThevon/TokenEater/pull/370) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jgravelle/jcodemunch-mcp/pull/1787"><img src="./assets/readme-demos/jcodemunch.png" alt="Intro scene: the name jCodeMunch beside its website on a phone"></a>
+      <br><b><a href="https://github.com/jgravelle/jcodemunch-mcp/pull/1787">jCodeMunch</a></b><br>Code retrieval for AI agents. Feature tour, revised after the maintainer's frame-by-frame review.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zereight/gitlab-mcp/pull/1224"><img src="./assets/readme-demos/gitlab-mcp.png" alt="Claude Code listing three open merge requests through gitlab-mcp"></a>
+      <br><b><a href="https://github.com/zereight/gitlab-mcp/pull/1224">gitlab-mcp</a></b><br>MCP server for GitLab. A real Claude Code session, recorded and edited down.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Syngnat/GoNavi/pull/1712"><img src="./assets/readme-demos/gonavi.png" alt="Scene reading MySQL to Kafka, one window, beside the GoNavi website on a phone"></a>
+      <br><b><a href="https://github.com/Syngnat/GoNavi/pull/1712">GoNavi</a></b><br>Multi-source database client. Feature tour in English and Chinese.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AThevon/TokenEater/pull/370"><img src="./assets/readme-demos/tokeneater.png" alt="Scene reading Build the popover you want over TokenEater's popover templates"></a>
+      <br><b><a href="https://github.com/AThevon/TokenEater/pull/370">TokenEater</a></b><br>macOS app for AI usage limits. Feature tour, added to the README by the maintainer.
+    </td>
+  </tr>
+</table>
+
+Click a picture for the merged pull request. These are projects I contributed to, not endorsements of my tool.
 
 Maintain an open-source project and want one? [Make your own](https://github.com/muchuanhung/make-demo-video#readme); it's free and runs in Claude Code.
 
