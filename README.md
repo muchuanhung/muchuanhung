@@ -1,6 +1,6 @@
 ### Hi there, I am Mu Chuan Hung 👋
 - **Frontend architecture:** React / Next.js, CSR/SSR trade-offs, performance
-- **AI-assisted delivery:** Claude Skills, MCP tool integration, modular AI workflows (`make-demo-studio`)
+- **AI-assisted delivery:** Claude Skills, MCP tool integration, modular AI workflows ([`make-demo-video`](https://github.com/muchuanhung/make-demo-video))
 - **Shipped:** enterprise WMS rebuild, React Native app on the App Store
 - **Moving toward:** senior / architect track — system design and full-stack
 
