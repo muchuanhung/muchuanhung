@@ -25,7 +25,7 @@
 
 ## Dawnline
 
-[Dawnline](https://github.com/muchuanhung/dawnline) ([live site](https://dawnline-tw.vercel.app)) checks a cycling, running or hiking route in Taiwan before you set out. Upload a GPX file and each segment is marked safe, caution, danger or undetermined.
+[Dawnline](https://github.com/muchuanhung/dawnline) checks a cycling, running or hiking route in Taiwan before you set out. Upload a GPX file and each segment is marked safe, caution, danger or undetermined.
 
 - **Four kinds of live data on one route:** township forecasts, rain gauges, radar rainfall and road events, matched to when you'd reach each segment.
 - **Missing data never reads as safe:** stale or absent data becomes "undetermined", with the reason. The rules are plain code, no LLM.
